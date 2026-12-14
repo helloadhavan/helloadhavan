@@ -31,105 +31,14 @@ My interests include:
 - Training language models and questioning every hyperparameter.
 - Optimizing GPU utilization instead of touching grass.
 - Occasionally remembering that Git commits exist.
-
 ---
 
-## `$ ls ./some_random_projects`
-
-### `01` — Twigwind
-
-```text id="2n0w5x"
-twigwind/
-└── currently under development
-```
-
-One of my software projects. Not everything I build involves a neural network, a tokenizer, or 40 billion training tokens.
-
-Sometimes I write normal software. Sometimes. It's a css framework (i shall commit once....)!
-
-[Explore my repositories →](https://github.com/helloadhavan?tab=repositories)
-
-### `02` — foodJournal
-
-```text id="0m5d7x"
-foodJournal/
-└── food-related things
-```
-
-A food journaling project.
-
-Because not every dataset needs to contain billions of tokens. Some things are better measured in meals (dead).
-
-[Explore my repositories →](https://github.com/helloadhavan?tab=repositories)
-
-### `03` — Binary Handling Library
-
-```text id="4h2p1a"
-binary-library/
-├── bits
-├── bytes
-└── things humans don't usually read directly
-```
-
-A library for working with binary data.
-
-For when strings are too friendly and you want to have a conversation with raw bytes instead (dead).
-
-[Explore my repositories →](https://github.com/helloadhavan?tab=repositories)
-
-### `04` — Custom Transformer Architectures
-
-```text id="1c9q4b"
-transformer-experiments/
-├── attention
-├── normalization
-├── model_blocks
-└── why_is_the_loss_not_decreasing
-```
-
-Experimenting with Transformer internals, custom neural network architectures, and the building blocks behind language models (almost dead).
-
-**Stack:** Python · PyTorch · Transformers
-
-### `05` — Language Model Pretraining
-
-```text id="4a7p2e"
-llm-training/
-├── dataset_pipeline.py
-├── train.py
-├── train_final.py
-├── train_final_v2.py
-└── train_this_one_trust_me.py
-```
-
-Training language models, processing massive text datasets, optimizing GPU utilization, and discovering new and exciting ways to run out of memory (not dead ;)!.
-
-**Stack:** PyTorch · Hugging Face · CUDA · Dataset pipelines
-
-**Current research question:** Is the model undertrained, or am I just staring at the loss curve too much?
-
-### `06` — Stock Prediction with LSTMs
-
-```text id="5r8j1d"
-stock-predictor/
-├── model.py
-├── train.py
-├── app.py
-└── maybe_the_market_is_random.py
-```
-
-Building a stock forecasting application using historical market data, an LSTM model, and a web interface.
-
-Trying to predict the stock market: a market that has access to information I don't, and apparently a sense of humor.
-
-**Stack:** PyTorch · LSTM · Flask · JavaScript
----
 
 ## `$ cat tech_stack.txt`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,bash&theme=dark" alt="Programming languages" />
+<img src="https://skillicons.dev/icons?i=python,go,c,js,html,css,bash&theme=dark" alt="Programming languages" />
 
 <img src="https://skillicons.dev/icons?i=pytorch,linux,docker,git,github&theme=dark" alt="Tools and technologies" />
 
