@@ -1,4 +1,4 @@
-  <div align="center">
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2500&pause=800&color=00FF99&center=true&vCenter=true&width=750&lines=hello%2C+world!;I+write+code.+Sometimes+I+commit+it.;It+was+supposed+to+be+a+small+experiment." alt="Animated introduction" />
 
@@ -8,6 +8,7 @@
 │ OCCUPATION: Software Developer                               │
 │ SPECIALTY : Turning small ideas into questionable projects   │
 │ STATUS    : Probably doing something                         │
+│ NEXT EVENT: Tomorrow is my birthday                          │
 │ LAST COMMIT: GitHub is asking if I'm still alive              │
 └──────────────────────────────────────────────────────────────┘
 ```
